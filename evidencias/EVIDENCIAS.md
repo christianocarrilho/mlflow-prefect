@@ -1,5 +1,9 @@
 # Evidências — Laboratório Encontro 06: MLflow e Prefect
 
+**Autor:** Christiano Henrique Carrilho Lopes da Silva\
+Código de pessoa: 1691353\
+Matrícula: 262987
+
 Execução completa do roteiro *Laboratório Encontro 06 — MLflow e Prefect*, do Passo 1 ao 11, começando de um ambiente vazio (sem `.venv`, `mlflow.db`, `mlartifacts/` e `prefect_home/`).
 
 - **Data:** 15/12/2026, das 20:31 às 20:38
