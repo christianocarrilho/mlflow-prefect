@@ -1,0 +1,31 @@
+(.venv) $ python flow_treino.py
+20:37:16.317 | INFO    | Flow run 'omniscient-walrus' - Beginning flow run 'omniscient-walrus' for flow 'treino-wine'
+20:37:16.320 | INFO    | Flow run 'omniscient-walrus' - View at http://127.0.0.1:4201/runs/flow-run/6da8caf0-d8d2-49c9-855d-9b79daa2d58c
+20:37:16.329 | INFO    | Task run 'carregar_dados-e75' - Carregados 178 vinhos
+20:37:16.329 | INFO    | Task run 'carregar_dados-e75' - Finished in state Completed()
+20:37:16.345 | INFO    | Task run 'validar_dados-a38' - Dados válidos
+20:37:16.346 | INFO    | Task run 'validar_dados-a38' - Finished in state Completed()
+2026/12/15 20:37:16 INFO mlflow.tracking.fluent: Experiment with name 'wine-prefect' does not exist. Creating a new experiment.
+2026/12/15 20:37:16 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+2026/12/15 20:37:16 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+20:37:18.917 | INFO    | Task run 'treinar-990' - LogisticRegression: accuracy=1.000
+20:37:18.919 | INFO    | Task run 'treinar-990' - Finished in state Completed()
+20:37:19.003 | INFO    | Task run 'treinar-c20' - RandomForest: accuracy=1.000
+20:37:19.006 | INFO    | Task run 'treinar-c20' - Finished in state Completed()
+20:37:19.045 | INFO    | Task run 'treinar-613' - GradientBoosting: accuracy=0.944
+20:37:19.046 | INFO    | Task run 'treinar-613' - Finished in state Completed()
+20:37:19.048 | INFO    | Task run 'promover-f7d' - Melhor: LogisticRegression (accuracy=1.000) | limiar=0.95
+Registered model 'wine-classifier' already exists. Creating a new version of this model...
+2026/12/15 20:37:19 WARNING mlflow.tracking._model_registry.fluent: Run with id fe818b34778f4e2ba3031ab02fcf0402 has no artifacts at artifact path 'model', registering model based on models:/m-6974b61ec7f949e5a88b0eae5827c11e instead
+2026/12/15 20:37:19 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: wine-classifier, version 2
+Created version '2' of model 'wine-classifier'.
+20:37:19.100 | INFO    | Task run 'promover-f7d' - APROVADO: wine-classifier versão 2 agora é o @champion
+20:37:19.101 | INFO    | Task run 'promover-f7d' - Finished in state Completed()
+20:37:19.340 | INFO    | Flow run 'omniscient-walrus' - Finished in state Completed()
+🏃 View run LogisticRegression at: http://127.0.0.1:5050/#/experiments/2/runs/fe818b34778f4e2ba3031ab02fcf0402
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+🏃 View run RandomForest at: http://127.0.0.1:5050/#/experiments/2/runs/df5f8456a8e94588b5887a56e304094d
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+🏃 View run GradientBoosting at: http://127.0.0.1:5050/#/experiments/2/runs/259e4859979d4096b6a7175416a88b07
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+

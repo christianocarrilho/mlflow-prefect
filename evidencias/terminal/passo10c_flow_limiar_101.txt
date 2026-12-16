@@ -1,0 +1,27 @@
+(.venv) $ python flow_treino.py --limiar 1.01
+20:37:21.165 | INFO    | Flow run 'augmented-goat' - Beginning flow run 'augmented-goat' for flow 'treino-wine'
+20:37:21.168 | INFO    | Flow run 'augmented-goat' - View at http://127.0.0.1:4201/runs/flow-run/487cdad1-4c0f-4525-b34e-f1a77023df63
+20:37:21.174 | INFO    | Task run 'carregar_dados-819' - Carregados 178 vinhos
+20:37:21.175 | INFO    | Task run 'carregar_dados-819' - Finished in state Completed()
+20:37:21.186 | INFO    | Task run 'validar_dados-391' - Dados válidos
+20:37:21.188 | INFO    | Task run 'validar_dados-391' - Finished in state Completed()
+2026/12/15 20:37:21 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+2026/12/15 20:37:21 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+2026/12/15 20:37:21 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+20:37:23.612 | INFO    | Task run 'treinar-5d7' - LogisticRegression: accuracy=1.000
+20:37:23.614 | INFO    | Task run 'treinar-5d7' - Finished in state Completed()
+20:37:23.692 | INFO    | Task run 'treinar-4d0' - RandomForest: accuracy=1.000
+20:37:23.694 | INFO    | Task run 'treinar-4d0' - Finished in state Completed()
+20:37:23.775 | INFO    | Task run 'treinar-9d6' - GradientBoosting: accuracy=0.944
+20:37:23.776 | INFO    | Task run 'treinar-9d6' - Finished in state Completed()
+20:37:23.777 | INFO    | Task run 'promover-5eb' - Melhor: LogisticRegression (accuracy=1.000) | limiar=1.01
+20:37:23.778 | INFO    | Task run 'promover-5eb' - REPROVADO: abaixo do limiar. O @champion continua onde estava.
+20:37:23.778 | INFO    | Task run 'promover-5eb' - Finished in state Completed()
+20:37:24.182 | INFO    | Flow run 'augmented-goat' - Finished in state Completed()
+🏃 View run LogisticRegression at: http://127.0.0.1:5050/#/experiments/2/runs/ae2b1bbfc48740df9613cf819bd138fe
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+🏃 View run RandomForest at: http://127.0.0.1:5050/#/experiments/2/runs/fad4b286f3ad4c42b26fe6582a004482
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+🏃 View run GradientBoosting at: http://127.0.0.1:5050/#/experiments/2/runs/b02d75a17479454caa454891538a90b6
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/2
+

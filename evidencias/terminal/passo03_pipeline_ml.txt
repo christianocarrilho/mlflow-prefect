@@ -1,0 +1,26 @@
+(.venv) $ python pipeline_ml.py
+2026/12/15 20:33:15 INFO mlflow.tracking.fluent: Experiment with name 'wine-classification' does not exist. Creating a new experiment.
+2026/12/15 20:33:15 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+2026/12/15 20:33:17 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+2026/12/15 20:33:18 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html
+Treino: 142 amostras | Teste: 36 amostras
+
+Treinando LogisticRegression...
+🏃 View run LogisticRegression at: http://127.0.0.1:5050/#/experiments/1/runs/e573e5b899d84516ba30edd6ffbeee60
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+  accuracy=1.000 | f1=1.000 | run_id=e573e5b899d84516ba30edd6ffbeee60
+
+Treinando RandomForest...
+🏃 View run RandomForest at: http://127.0.0.1:5050/#/experiments/1/runs/2abad84a26f148f88f6c3bce4cdc988f
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+  accuracy=1.000 | f1=1.000 | run_id=2abad84a26f148f88f6c3bce4cdc988f
+
+Treinando GradientBoosting...
+🏃 View run GradientBoosting at: http://127.0.0.1:5050/#/experiments/1/runs/56ff4329d43f494ebd9e66effd25df1a
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+  accuracy=0.944 | f1=0.944 | run_id=56ff4329d43f494ebd9e66effd25df1a
+🏃 View run pipeline at: http://127.0.0.1:5050/#/experiments/1/runs/6fce1bcb7f1d4db69fa82a4861f3ce39
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+
+Treino concluído. Veja os runs em http://127.0.0.1:5050
+

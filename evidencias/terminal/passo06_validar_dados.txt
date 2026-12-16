@@ -1,0 +1,10 @@
+(.venv) $ python validar_dados.py
+Dataset: 178 linhas, 4 colunas
+✓ Dados válidos: todos os checks passaram
+🏃 View run data-validation at: http://127.0.0.1:5050/#/experiments/1/runs/5103c64f9edb4199b843ca020d6a049b
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+✗ Schema rejeitou os dados (esperado):
+  Column 'alcohol' failed element-wise validator number 0: in_range(8.0, 16.0) failure cases: 99.0
+🏃 View run data-validation-failed at: http://127.0.0.1:5050/#/experiments/1/runs/af4a2a601fac4d50b3a6729e714eb7f1
+🧪 View experiment at: http://127.0.0.1:5050/#/experiments/1
+

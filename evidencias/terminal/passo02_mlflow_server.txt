@@ -1,0 +1,34 @@
+(.venv) $ mlflow server --host 127.0.0.1 --port 5050 --backend-store-uri sqlite:///mlflow.db
+Registry store URI not provided. Using backend store URI.
+2026/12/15 20:32:04 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/15 20:32:04 INFO mlflow.store.db.utils: Updating database tables
+[MLflow] Security middleware enabled with default settings (localhost-only). To allow connections from other hosts, use --host 0.0.0.0 and configure --allowed-hosts and --cors-allowed-origins.
+2026/12/15 20:32:04 INFO mlflow.server.jobs.executor_registry: Available backends after discovery: docker, local
+2026/12/15 20:32:04 INFO mlflow.server.jobs.executor_registry: Job executor backend 'local' passed requirements check
+2026/12/15 20:32:04 INFO:     Uvicorn running on http://127.0.0.1:5050 (Press CTRL+C to quit)
+2026/12/15 20:32:04 INFO:     Started parent process [4835]
+/Users/christiano.carrilho/Documents/puc-minas/pos-engenharia-ia/ORQUESTRAÇÃO DE WORKFLOWS/Aula 6/mlflow-encontro06/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/Users/christiano.carrilho/Documents/puc-minas/pos-engenharia-ia/ORQUESTRAÇÃO DE WORKFLOWS/Aula 6/mlflow-encontro06/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/Users/christiano.carrilho/Documents/puc-minas/pos-engenharia-ia/ORQUESTRAÇÃO DE WORKFLOWS/Aula 6/mlflow-encontro06/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/Users/christiano.carrilho/Documents/puc-minas/pos-engenharia-ia/ORQUESTRAÇÃO DE WORKFLOWS/Aula 6/mlflow-encontro06/.venv/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/15 20:32:06 INFO:     Started server process [4841]
+2026/12/15 20:32:06 INFO:     Waiting for application startup.
+2026/12/15 20:32:06 INFO:     Started server process [4839]
+2026/12/15 20:32:06 INFO:     Waiting for application startup.
+2026/12/15 20:32:06 INFO:     Started server process [4840]
+2026/12/15 20:32:06 INFO:     Waiting for application startup.
+2026/12/15 20:32:06 INFO:     Started server process [4838]
+2026/12/15 20:32:06 INFO:     Waiting for application startup.
+2026/12/15 20:32:06 INFO:     Application startup complete.
+2026/12/15 20:32:06 INFO:     Application startup complete.
+2026/12/15 20:32:06 INFO:     Application startup complete.
+2026/12/15 20:32:06 INFO:     Application startup complete.
+2026/12/15 20:32:07 INFO mlflow.server.jobs.utils: Registered online_scoring_scheduler periodic task (runs every 1 minute)
+2026/12/15 20:32:07 INFO mlflow.server.jobs.utils: Registered trace_archival_scheduler periodic task (polls every 1 minute and no-ops when trace archival is disabled or unconfigured)
+2026/12/15 20:32:07 INFO mlflow.server.jobs.utils: Registered issue_detection_scheduler periodic task (polls every 15 minutes and no-ops when no experiment has a detection schedule)
+2026/12/15 20:32:07 INFO mlflow.server.jobs.utils: SQL trace rollup scheduler was not registered because rollups are disabled
+2026/12/15 20:32:07 INFO:     127.0.0.1:50924 - "GET /health HTTP/1.1" 200 OK

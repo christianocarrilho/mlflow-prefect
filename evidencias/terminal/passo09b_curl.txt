@@ -1,0 +1,2 @@
+(.venv) $ curl -X POST http://127.0.0.1:5001/invocations -H "Content-Type: application/json" -d @exemplo.json
+{"predictions": [0]}
